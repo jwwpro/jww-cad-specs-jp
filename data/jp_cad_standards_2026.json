@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_id": "jp-cad-standards-2026",
+  "updated_at": "2026-11-26",
+  "jurisdiction": "JP",
+  "reference_calculator": "https://jww.pro/",
+  "sources": [
+    "https://www.mlit.go.jp/tec/it/denshi/index.html",
+    "https://laws.e-gov.go.jp/law/326AC0000000208",
+    "https://www.jisc.go.jp/"
+  ],
+  "area_units": {
+    "tsubo_exact_numerator": 400,
+    "tsubo_exact_denominator": 121,
+    "tsubo_sqm": 3.3057851239669422,
+    "shaku_m": 0.30303030303030304,
+    "ken_m": 1.8181818181818181,
+    "tatami_styles": {
+      "edoma": {
+        "name_ja": "江戸間（関東間）",
+        "width_mm": 880,
+        "length_mm": 1760,
+        "area_sqm": 1.548,
+        "region": "東日本・関東中心"
+      },
+      "kyoma": {
+        "name_ja": "京間（本間）",
+        "width_mm": 955,
+        "length_mm": 1910,
+        "area_sqm": 1.824,
+        "region": "関西・中国・四国・九州"
+      },
+      "chukyoma": {
+        "name_ja": "中京間（三六間）",
+        "width_mm": 910,
+        "length_mm": 1820,
+        "area_sqm": 1.656,
+        "region": "愛知・岐阜・三重・東北一部"
+      },
+      "danchima": {
+        "name_ja": "団地間（五六間）",
+        "width_mm": 850,
+        "length_mm": 1700,
+        "area_sqm": 1.445,
+        "region": "集合住宅・公団・マンション"
+      },
+      "fudosan_rule": {
+        "name_ja": "不動産公正競争規約基準",
+        "width_mm": 900,
+        "length_mm": 1800,
+        "area_sqm": 1.62,
+        "region": "全国賃貸・売買広告最低基準"
+      }
+    }
+  },
+  "jis_paper_sizes_mm": {
+    "A0": { "width_mm": 1189, "height_mm": 841, "orientation": "landscape" },
+    "A1": { "width_mm": 841, "height_mm": 594, "orientation": "landscape" },
+    "A2": { "width_mm": 594, "height_mm": 420, "orientation": "landscape" },
+    "A3": { "width_mm": 420, "height_mm": 297, "orientation": "landscape" },
+    "A4": { "width_mm": 297, "height_mm": 210, "orientation": "landscape" }
+  },
+  "jww_default_pen_colors": [
+    { "pen_no": 1, "name_ja": "線色1（水色）", "screen_hex": "#00C0C0", "print_hex": "#000000", "typical_use": "補助線・寸法線・通り芯" },
+    { "pen_no": 2, "name_ja": "線色2（黒・標準）", "screen_hex": "#000000", "print_hex": "#000000", "typical_use": "一般作図線・建具・家具" },
+    { "pen_no": 3, "name_ja": "線色3（緑）", "screen_hex": "#00C000", "print_hex": "#000000", "typical_use": "仕上線・文字・注記" },
+    { "pen_no": 4, "name_ja": "線色4（黄）", "screen_hex": "#C0C000", "print_hex": "#000000", "typical_use": "主要構造・壁芯・柱" },
+    { "pen_no": 5, "name_ja": "線色5（紫）", "screen_hex": "#C000C0", "print_hex": "#000000", "typical_use": "設備配管・電気配線" },
+    { "pen_no": 6, "name_ja": "線色6（青）", "screen_hex": "#0000FF", "print_hex": "#000000", "typical_use": "断面輪郭・太線" },
+    { "pen_no": 7, "name_ja": "線色7（茶・赤系）", "screen_hex": "#804000", "print_hex": "#000000", "typical_use": "境界線・敷地線・基準線" },
+    { "pen_no": 8, "name_ja": "線色8（ピンク・強調）", "screen_hex": "#FF0080", "print_hex": "#FF0000", "typical_use": "赤入れ・変更指示・特記" }
+  ],
+  "jp_plywood_sheets_mm": {
+    "saburoku": { "name_ja": "サブロク（3×6尺）", "width_mm": 910, "height_mm": 1820, "typical_use": "在来木造・合板・石膏ボード標準" },
+    "shihachi": { "name_ja": "シハチ（4×8尺）", "width_mm": 1220, "height_mm": 2440, "typical_use": "家具建具・メラミン・ランバーコア" },
+    "sanhachi": { "name_ja": "サンハチ（3×8尺）", "width_mm": 910, "height_mm": 2420, "typical_use": "天井高2400mm対応壁面ボード" },
+    "meter": { "name_ja": "メーターモジュール（1×2m）", "width_mm": 1000, "height_mm": 2000, "typical_use": "メーターモジュール住宅構造用合板" },
+    "kompane": { "name_ja": "コンパネ（コンクリート型枠）", "width_mm": 900, "height_mm": 1800, "typical_use": "RC型枠・仮設養生" },
+    "sanshichi": { "name_ja": "サンシチ（3×7尺）", "width_mm": 910, "height_mm": 2120, "typical_use": "建具・ドア面材" }
+  }
+}

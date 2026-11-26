@@ -1,0 +1,42 @@
+{
+  "title": "jww-cad-specs-jp: 2026 Japanese CAD Reference Datasets & Area/Scale/Nesting Calculation Engine",
+  "upload_type": "dataset",
+  "publication_date": "2026-11-26",
+  "version": "2026.1.0",
+  "language": "jpn",
+  "description": "Open structured reference datasets (JSON/CSV) and zero-dependency ESM calculation formulas for Japanese Jw_cad (JWW), MLIT SXF, and public survey SIMA workflows (legal 400/121 tsubo, 5 tatami standards, Sansha triangulation area, SIMA coordinate area, JIS paper/scale poster tiling, and Japanese plywood sheet yield). Published by Jww.Pro (https://jww.pro/).",
+  "creators": [
+    {
+      "name": "Jww.Pro Maintainers",
+      "type": "Organization",
+      "affiliation": "Jww.Pro"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "jw-cad",
+    "jww",
+    "sxf",
+    "sima",
+    "japan",
+    "architecture",
+    "open-data",
+    "jww.pro",
+    "2026"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://jww.pro/",
+      "relation": "isSupplementTo",
+      "resource_type": "software",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/jwwpro/jww-cad-specs-jp",
+      "relation": "isDerivedFrom",
+      "resource_type": "software",
+      "scheme": "url"
+    }
+  ]
+}

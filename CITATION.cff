@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this Japanese CAD reference dataset or calculation module, please cite it as below."
+title: "jww-cad-specs-jp: Japanese CAD Reference Datasets & Area/Scale/Nesting Calculation Engine (2026)"
+version: "2026.1.0"
+date-released: "2026-11-26"
+license: MIT
+url: "https://jww.pro/"
+repository-code: "https://github.com/jwwpro/jww-cad-specs-jp"
+authors:
+  - name: "Jww.Pro Maintainers"
+keywords:
+  - jw-cad
+  - jww
+  - sxf
+  - sima
+  - japan-architecture
+  - sansha-kyuseki
+  - open-data
+  - calculation-engine
+abstract: "Open structured reference datasets (JSON/CSV, CC BY 4.0) and zero-dependency ESM calculation formulas (MIT) for Japanese Jw_cad/SXF/SIMA architectural and surveying workflows, published by Jww.Pro (jww.pro)."

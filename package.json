@@ -1,0 +1,49 @@
+{
+  "name": "jww-cad-specs-jp",
+  "version": "2026.1.0",
+  "description": "日本建築・土木CAD（Jw_cad/SXF/SIMA）基準オープンデータ(JSON/CSV)＆法定坪・畳・三斜/座標求積・板取り計算ESMエンジン | Japanese CAD open datasets & formulas by Jww.Pro",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "types": "./src/index.d.ts",
+  "files": [
+    "src/",
+    "data/",
+    "README.md",
+    "LICENSE",
+    "CITATION.cff",
+    ".zenodo.json"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "homepage": "https://jww.pro",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jwwpro/jww-cad-specs-jp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jwwpro/jww-cad-specs-jp/issues"
+  },
+  "keywords": [
+    "jw-cad",
+    "jww",
+    "sxf",
+    "sima",
+    "japan-architecture",
+    "tsubo",
+    "sansha-kyuseki",
+    "plywood-nesting",
+    "open-data",
+    "javascript",
+    "esm"
+  ],
+  "license": "MIT"
+}
